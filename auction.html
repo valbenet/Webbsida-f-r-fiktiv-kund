@@ -3,29 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stil.css">
     <script src="script.js"></script>
     <title>Hotbils Auctions</title>
 </head>
 <body>
     <header>
-        <img src="7b95a314-98b9-4372-804e-4b625df084b4.png" alt="Logo">    
+        <img src="7b95a314-98b9-4372-804e-4b625df084b4.png" alt="Logo" id="Logo">    
+
+        <p id="motto"><i>- Små Bilar. Stora Bud
+            Auktioner för Hot Wheels-samlare
+        </i></p>
+
+        <button id="indexButton" onclick="location.href= 'index.html'"><p><i>Hem</i></p></button>
+
+        <button id="auctionButton" onclick="location.href = 'auction.html'"><p><i>Auktion</i></p></button>
+        
+        <button id="aboutButton" onclick="location.href = 'about.html'"><p><i>Om oss</i></p></button>
+
     </header>
     
-    <nav>
-        <a href="index.html">Hem</a>
-
-        <a href="auction.html">Auktion</a>
-        
-        <a href="about.html">Om oss</a>
-    </nav>
-    
     <main>
-
+        <div id="yourBid">Dina Bud</div>
+        
+        <div id="setBid">Lägg Bud</div>
+        
+        <div id="history">Tidigare Bud</div>
+        
+        <div id="picture"></div>
+        
+        <div id="pictureText"></div>
     </main>
     
     <footer>
-
+        <p>&copy;Hotbils Auctions</p>
     </footer>
 </body>
 </html>

@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+  --color-scheme: dark;
+  --bg: rgb(28 39 38);
+  --surface: rgb(36 56 54);
+  --surface-muted: rgb(47 70 68);
+  --text: rgb(222 227 227);
+  --muted: rgb(169 188 187);
+  --border: rgb(51 76 74);
+  --primary: rgb(24 190 177);
+  --primary-hover: rgb(28 222 207);
+  --primary-contrast: rgb(16 24 39);
+  --accent: rgb(225 74 141);
+  --accent-contrast: rgb(16 24 39);
+  --secondary: rgb(99, 190, 24);
+  --tertiary: rgb(56, 78, 59);
+  --success: rgb(36, 36, 36);
+  --warning: rgb(141, 141, 141);
+  --danger: rgb(85, 85, 85);
+  --shadow: 0 18px 52px rgba(0, 0, 0, 0.36);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --font-body: "Poppins", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: "Oswald", Georgia, "Times New Roman", serif;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    place-content: center;
+    background: var(--bg);
+    height: 20dvh;
+}
+
+#Logo{
+    display: flex;
+    height: auto;
+    width: 10dvw;
+    place-content: left;
+    align-items: center;
+    margin-right: 27.5dvw;
+}
+
+a{
+    font-family: var(--font-body);
+    padding: 5px;
+    font-size: 20px;
+    color: var(--text);
+}
+
+button{
+    place-content: right;
+    background-color: var(--surface-muted);
+    width: 7.5dvw;
+    height: 5dvh;
+    border-radius: var(--radius-md);
+    padding: 10px;
+    margin: 10px;
+    font-family: var(--font-body);
+}
+
+p{
+    font-family: var(--font-heading);
+    color: var(--text);
+    font-size: 30px;
+}
+
+#motto{
+    width: 310px;
+    display: flex;
+    margin-right: 27.5dvw;
+}
+
+main{
+    display: grid;
+    grid-template-areas: 
+        "aa bb bb cc dd"
+        "aa bb bb cc dd"
+        "aa ee ee cc dd"
+        "aa ee ee cc dd"
+        "aa ee ee cc dd";
+}
+
+#yourBid{
+    margin: 0;
+    display: grid;
+    grid-area: aa;
+    background: var(--surface-muted);
+    width: 15dvw;
+    height: 100dvh;
+    font-family: var(--font-heading);
+    font-size: 30px;
+}
+
+#setBid{
+    display: grid;
+    grid-area: cc;
+    background: var(--surface-muted);
+    width: 30dvw;
+    height: 100dvh;
+    font-family: var(--font-heading);
+    font-size: 30px;
+}
+
+#history{
+    display: grid;
+    grid-area: dd;
+    background: var(--surface);
+    width: 15dvw;
+    height: 100dvh;
+    font-family: var(--font-heading);
+    font-size: 30px;
+}
+
+#picture{
+    grid-area: bb;
+    background: var(--warning);
+    width: 40dvw;
+}
+
+#pictureText{
+    grid-area: ee;
+    background: var(--text);
+    width: 40dvw;
+}
+
+footer{
+    display: flex;
+    background: var(--tertiary);
+    width: 100dvw;
+    height: 5dvh;
+    place-content: center;
+    align-items: center;
+    font-family: var(--font-heading);
+}

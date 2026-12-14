@@ -5,7 +5,7 @@
 }
 
 :root{
-      --color-scheme: dark;
+  --color-scheme: dark;
   --bg: rgb(28 39 38);
   --surface: rgb(36 56 54);
   --surface-muted: rgb(47 70 68);
@@ -17,11 +17,11 @@
   --primary-contrast: rgb(16 24 39);
   --accent: rgb(225 74 141);
   --accent-contrast: rgb(16 24 39);
-  --secondary: rgb(155 190 24);
-  --tertiary: rgb(190 130 24);
-  --success: rgb(74 222 128);
-  --warning: rgb(250 204 21);
-  --danger: rgb(251 113 133);
+  --secondary: rgb(99, 190, 24);
+  --tertiary: rgb(56, 78, 59);
+  --success: rgb(36, 36, 36);
+  --warning: rgb(141, 141, 141);
+  --danger: rgb(85, 85, 85);
   --shadow: 0 18px 52px rgba(0, 0, 0, 0.36);
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -35,24 +35,44 @@ header{
     align-items: center;
     place-content: center;
     background: var(--bg);
+    height: 20dvh;
 }
 
 #Logo{
+    display: flex;
     height: auto;
     width: 10dvw;
-    place-content: center;
+    place-content: left;
     align-items: center;
-}
-
-nav{
-    display: flex;
-    place-content: center;
-    align-items: center;
-    font-family: var(--font-heading);
+    margin-right: 27.5dvw;
 }
 
 a{
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     padding: 5px;
     font-size: 20px;
+    color: var(--text);
 }
+
+button{
+    place-content: right;
+    background-color: var(--surface-muted);
+    width: 7.5dvw;
+    height: 5dvh;
+    border-radius: var(--radius-md);
+    padding: 10px;
+    margin: 10px;
+}
+
+p{
+    font-family: var(--font-heading);
+    color: var(--text);
+    font-size: 30px;
+}
+
+#motto{
+    width: 300px;
+    display: flex;
+    margin-right: 27.5dvw;
+}
+
